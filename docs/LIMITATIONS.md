@@ -1,4 +1,4 @@
-# Security and methodological limitations (private alpha)
+# Security and methodological limitations (public alpha)
 
 - Local hashes detect mismatches against trusted expectations; without an
   independently retained digest a malicious user can alter both files and
@@ -37,7 +37,7 @@
   pentest or professional compliance certification.
 - Python 3.11+ is the target; running on each supported OS/Python version needs
   independent verification. Windows file verification fails closed when
-  required descriptor operations cannot be used. Intel macOS Python 3.13 was verified; Windows, Apple Silicon, Python 3.11,
-  and broader compatibility remain unverified.
+  required descriptor operations cannot be used. See [verified platform results](TESTING.md) for actual test coverage;
+  Windows and any untested platform/version remain unverified.
 - No runtime third-party dependencies; build tooling is local setuptools/wheel.
   The standalone toolkit is MIT-licensed; it is an alpha release.
