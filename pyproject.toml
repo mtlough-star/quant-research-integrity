@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-research-integrity"
+version = "0.1.2"
+description = "Local quantitative research readiness and evidence verification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: POSIX"]
+
+[project.scripts]
+quant-integrity = "quant_research_integrity.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quant_research_integrity*"]
