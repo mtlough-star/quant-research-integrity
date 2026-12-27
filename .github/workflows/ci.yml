@@ -1,5 +1,5 @@
 name: Synthetic integrity tests
-# Manual during private staging. Owner may enable push/pull_request after release.
+# Manual verification; no automatic workflow runs.
 on:
   workflow_dispatch:
 permissions:

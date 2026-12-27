@@ -17,7 +17,7 @@ exercise its console entry point. No private research is needed for any check.
 
 Local v0.1.2 tests passed on Linux x86_64 Python 3.12/3.13 and the owner
 reported a full archive verification PASS on Intel macOS 15.8.1 / Python
-3.13.15. Python 3.11 and Apple Silicon remain unverified. The draft manual
-CI workflow covers Linux and both Intel and ARM macOS; it has not yet run. Runtime
+3.13.15. Python 3.11 and Apple Silicon remain unverified. The manual CI workflow covers Linux and both Intel and ARM macOS.
+See repository Actions for actual run results; do not infer coverage from the matrix alone. Runtime
 file verification requires safe descriptor operations; unsupported platforms
 return an operational error rather than using an unsafe fallback.

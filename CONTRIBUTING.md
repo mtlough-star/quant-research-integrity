@@ -1,4 +1,4 @@
-# Contributing (draft for a future public release)
+# Contributing
 
 Keep core local-first and dependency-light, with synthetic examples only. Do not
 include actual trading strategies, accounts, restricted datasets, API keys,
@@ -9,4 +9,4 @@ proposed change and a minimal invented fixture. Run:
 Schema/status semantics must fail closed for missing required inputs and
 remain versioned; changes to the contract require tests and documentation.
 No pull request should add trading execution, network services, or telemetry
-to core. This document does not authorize submission or publication.
+to core. For vulnerabilities, follow [SECURITY.md](SECURITY.md).

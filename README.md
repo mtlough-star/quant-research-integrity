@@ -25,7 +25,11 @@ and an Intel Mac with macOS 15.8.1 and Python 3.13.15. Safe descriptor
 operations are required for file verification. Other configurations remain
 subject to verification.
 
-From the extracted source directory:
+Clone the repository and run the synthetic verification suite:
+
+    git clone https://github.com/mtlough-star/quant-research-integrity.git
+    cd quant-research-integrity
+
 
     python3 -m unittest discover -v
     python3 examples/synthetic_demo.py
@@ -46,7 +50,8 @@ See [usage](docs/USAGE.md), [limitations](docs/LIMITATIONS.md), and
 
 ## Status
 
-Private alpha staging; not yet publicly released or published to PyPI.
+v0.1.2 is an initial alpha source release. The distribution is not published
+to PyPI. Feedback and contributions using synthetic examples are welcome.
 Distribution: `quant-research-integrity`; module: `quant_research_integrity`;
 CLI: `quant-integrity`.
 

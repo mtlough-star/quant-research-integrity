@@ -40,4 +40,4 @@
   required descriptor operations cannot be used. Intel macOS Python 3.13 was verified; Windows, Apple Silicon, Python 3.11,
   and broader compatibility remain unverified.
 - No runtime third-party dependencies; build tooling is local setuptools/wheel.
-  The standalone toolkit is MIT-licensed and remains in private staging.
+  The standalone toolkit is MIT-licensed; it is an alpha release.

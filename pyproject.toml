@@ -13,6 +13,10 @@ license = "MIT"
 license-files = ["LICENSE"]
 classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: POSIX"]
 
+[project.urls]
+Repository = "https://github.com/mtlough-star/quant-research-integrity"
+Issues = "https://github.com/mtlough-star/quant-research-integrity/issues"
+
 [project.scripts]
 quant-integrity = "quant_research_integrity.cli:main"
 

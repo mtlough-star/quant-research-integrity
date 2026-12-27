@@ -1,4 +1,4 @@
-# Changelog (private candidate)
+# Changelog
 
 ## 0.1.2
 - Reject nonregular/symlink metadata files; bound metadata reads to 16 MiB,
@@ -11,7 +11,7 @@
   with pinned action commits and no persisted checkout credentials.
 - Metadata paths must now name regular files (not final symlinks).
 - Owner-side Intel macOS verification passed; add MIT license and package
-  licensing metadata for private repository staging.
+  licensing metadata for the initial alpha source release.
 - No changes to v1 JSON schemas.
 
 ## 0.1.1
